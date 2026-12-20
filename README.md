@@ -1,6 +1,6 @@
 # Focus Task Pomodoro: Pixel Theme
 
-Focus Pixel is a pixel-art desktop planner built with Electron and vanilla JavaScript. Plan a day, focus on one task, and keep a record of small daily habits. To-Do List is a pixel-art desktop app built with Electron. It saves your planner on your computer.
+Focus Task Pomodoro is a pixel-art desktop planner built with Electron and JavaScript. Plan a day, focus on one task, and keep a record of small daily habits. It saves your planner on your computer.
 
 ## Getting started
 
